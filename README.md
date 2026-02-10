@@ -1,30 +1,46 @@
-# Marcelo Mussi 🐈‍⬛
+# Hey, I'm Marcelo Mussi 👋
 
-[![Gmail Badge](https://img.shields.io/badge/-Gmail-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:mussi@prodev.com.br)](mailto:mussi@prodev.com.br)
-[![Github Badge](https://img.shields.io/badge/-Github-000?style=flat-square&logo=Github&logoColor=white&link=https://github.com/lucasgdb)](https://github.com/prodevcom)
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/marcelo-mussi/)](https://www.linkedin.com/in/marcelo-mussi/)
+**Full Stack Engineer | AI Enthusiast | Dubai, UAE**
+
+I build end-to-end products — from Flutter mobile apps to Laravel backends and Next.js frontends, powered by AI integrations. 17+ years shipping across the full stack, delivering intelligent systems that scale from MVP to production.
+
+```ts
+const marcelo = {
+  stack: ["Flutter", "Laravel", "Next.js", "NestJS", "Python"],
+  ai:    ["OpenAI", "Claude", "LangChain", "RAG"],
+  infra: ["Docker", "AWS", "Terraform", "GitHub Actions"],
+  data:  ["PostgreSQL", "MongoDB", "Redis"],
+  focus: "End-to-end delivery",
+};
+```
+
+## What I do
+
+- 📱 **Mobile** — Flutter apps from MVP to App Store & Google Play
+- ⚙️ **Backend** — Laravel, NestJS, and Node.js APIs that scale
+- 🤖 **AI** — Chatbots, agents, RAG pipelines, and LLM integrations
+- 🌐 **Web** — Next.js dashboards, admin panels, and platforms
+
+## Career highlights
+
+- **Head of Software Engineering** at Enhance (Dubai) — Flutter architecture, scalable systems
+- **CTO** at eduK (São Paulo) — Mobile-first delivery for social impact
+- **Founder** at Prodev — Consulting company since 2008
+- **8 companies** · **30+ products shipped** · **17+ years building**
+
+## Currently
+
+- 🌍 Based in Dubai, UAE
+- ✅ Available for freelance, consulting, and partnerships
+
+## Let's connect
+
+[![Email](https://img.shields.io/badge/mussi@prodev.com.br-0D1117?style=flat&logo=gmail&logoColor=white)](mailto:mussi@prodev.com.br)
+[![LinkedIn](https://img.shields.io/badge/marcelo--mussi-0D1117?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcelo-mussi/)
+[![GitHub](https://img.shields.io/badge/prodevcom-0D1117?style=flat&logo=github&logoColor=white)](https://github.com/prodevcom)
+[![Medium](https://img.shields.io/badge/@marcelomussi-0D1117?style=flat&logo=medium&logoColor=white)](https://medium.com/@marcelomussi)
+[![Portfolio](https://img.shields.io/badge/mussi.tech-0D1117?style=flat&logo=safari&logoColor=white)](https://mussi.tech/en)
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=prodevcom&theme=dracula&count_private=true" alt="prodevcom"/>
-   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prodevcom&layout=compact&theme=dracula&langs_count=8&count_private=true" alt="prodevcom"/>
-</p>
-
-<!-- ![Prodev's GitHub stats](http://github-readme-streak-stats.herokuapp.com/?user=ProdevCom&theme=dracula&count_private=true)<br>-->
-<!--![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=prodevcom&layout=compact&theme=dracula&langs_count=8&count_private=true)<br> -->
-
-<!--
-**prodevcom/prodevcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<sub>May the Force be with you.</sub>
