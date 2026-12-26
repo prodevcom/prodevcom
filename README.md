@@ -45,10 +45,10 @@ Working on end-to-end strategy, operations, and applied AI engagements with the 
 ## Relax & Play — Browser Arcade
 
 <a href="https://mussi.tech/games">
-  <img src="assets/arcade-banner.jpg" alt="Relax & Play — 10 instant browser games at mussi.tech/games" width="100%" />
+  <img src="assets/arcade-banner.jpg" alt="Relax & Play — 12 instant browser games at mussi.tech/games" width="100%" />
 </a>
 
-7 Arcade & Strategy titles (`STARFRONT`, `VORTEX`, `GRIDRUN`, `PRISMA`, `SWARM`, `BLOCKOUT`, `Vipera`) + 3 Luxury Card Games (`SOLITAIRE`, `FREECELL`, `BURACO`), crafted pixel-by-pixel on HTML5 Canvas + Web Audio API with AI agents.
+9 Arcade & Strategy titles (`STARFRONT`, `VORTEX`, `GRIDRUN`, `PRISMA`, `SWARM`, `BLOCKOUT`, `LUMINA`, `ELIXIR`, `Vipera`) + 3 Luxury Card Games (`SOLITAIRE`, `FREECELL`, `BURACO`), crafted pixel-by-pixel on HTML5 Canvas + Web Audio API with AI agents.
 
 ## Technical Snapshot
 
